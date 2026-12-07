@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat with virtual Executive Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Executive Board</h1>
+
+    <div class="cards-container">
+        <!-- CEO kortti -->
+        <div class="card">
+            <h2>CEO</h2>
+            <p>Chief Executive Officer</p>
+        </div>
+
+        <!-- CFO kortti -->
+        <div class="card">
+            <h2>CFO</h2>
+            <p>Chief Financial Officer</p>
+        </div>
+
+        <!-- CTO kortti -->
+        <div class="card">
+            <h2>CTO</h2>
+            <p>Chief Technology Officer</p>
+        </div>
+
+        <!-- HR kortti -->
+        <div class="card">
+            <h2>HR</h2>
+            <p>Human Resources</p>
+        </div>
+
+        <!-- Devil's Advocate kortti -->
+        <div class="card">
+            <h2>Devil's Advocate</h2>
+            <p>Challenges ideas</p>
+        </div>
+    </div>
+
+    <!-- Chat korttien alle -->
+    <div class="chat-section">
+        <h2>Idea here:</h2>
+
+        <!-- Kirjoitus laatikko -->
+        <div class="input-area">
+            <textarea id="idea-input" placeholder="Type idea... /Kirjoita idea..." rows="3"></textarea>
+            <button id="send-btn">Send Idea</button>
+        </div>
+
+        <!-- Liukuva puhumis alue -->
+        <div class="message-box" id="message-box">
+            <p class="placeholder-msg">Puhuminen näkyy tässä:</p>
+        </div>
+    </div>
+</body>
+</html>

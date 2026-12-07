@@ -1,0 +1,121 @@
+/* Sivu body */
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    margin: 0;
+    padding: 30px;
+}
+
+h1 {
+    text-align: center;
+    color: #222;
+    margin-bottom: 30px;
+}
+
+/* Flexbox container — Kortit mahdutetaan vierekkäin */
+.cards-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+/* Yksittäiset kortit */
+.card {
+    background: white;
+    border-radius: 50px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+    width: 180px;
+    text-align: center;
+    padding: 24px 16px;
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-15px);
+}
+
+/* Kuva Tai sprite*/
+.card img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 16px;
+    background: #e0e0e0;
+}
+
+.card h2 {
+    margin: 0 0 6px 0;
+    font-size: 1.25rem;
+    color: #1a1a1a;
+}
+
+.card p {
+    margin: 0;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* Chat laatikko */
+.chat-section {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+}
+
+.chat-section h2 {
+    margin-top: 0;
+    color: #222;
+}
+
+/* Kirjoitus laatikko*/
+.input-area {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.input-area textarea {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 1rem;
+    resize: vertical;
+    font-family: inherit;
+}
+
+.input-area button {
+    padding: 12px 24px;
+    background: #4a90e2;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.input-area button:hover {
+    background: #357abd;
+}
+
+/* Liukuva chat laatikko*/
+.message-box {
+    height: 300px;             
+    overflow-y: auto;         /* Scrollaus */
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    padding: 16px;
+    background: #fafafa;
+}
+
+.message-box .placeholder-msg {
+    color: #999;
+    font-style: italic;
+    margin: 0;
+}
