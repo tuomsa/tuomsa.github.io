@@ -1,11 +1,11 @@
 console.log ("Script loaded sssertsr");
 
-const persoonat = [
+const persoonat = [   /*Persoonat arrray */
     {   
-        id:"ceo",
-        name: "CEO",
-        description: "",
-        systemPrompt: "This CEO is very strategic.",
+        id:"ceo", /* Persoonan id */
+        name: "CEO", /* Persoonan nimi */
+        description: "", /* Persoonan kuvaus */
+        systemPrompt: "This CEO is very strategic.", /* Persoonan system prompt */
 
     },
 
@@ -39,27 +39,30 @@ const persoonat = [
     }
 ];
 
-const ceoCard = document.getElementById("ceo");
+
+let valittuPersoona = null; /* Pitää kirjaa mikä persoona on valittu */
+
+const ceoCard = document.getElementById("ceo"); /* Hakee HTML elementin id:llä "ceo" */ 
 ceoCard.addEventListener("click", function() {
     console.log("CEO card clicked!");
 });
 
-const cfoCard = document.getElementById("cfo");
+const cfoCard = document.getElementById("cfo"); 
 cfoCard.addEventListener("click", function() {
     console.log("CFO card clicked!");
 });
 
-const ctoCard = document.getElementById("cto");
+const ctoCard = document.getElementById("cto");       
 ctoCard.addEventListener("click", function() {
     console.log("CTO card clicked!");
 });
 
-const hrCard = document.getElementById("hr");
+const hrCard = document.getElementById("hr");   
 hrCard.addEventListener("click", function() {
     console.log("HR card clicked!");
 });
 
-const devilsAdvocateCard = document.getElementById("devils-advocate");
+const devilsAdvocateCard = document.getElementById("devils-advocate"); /* Hakee HTML elementin id:llä "devils-advocate" */
 devilsAdvocateCard.addEventListener("click", function() {
     console.log("Devil's Advocate card clicked!");
 });
