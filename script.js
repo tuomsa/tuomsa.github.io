@@ -1,4 +1,4 @@
-console.log ("Script loaded successfully!");
+console.log ("Script loaded sssertsr");
 const persoonat = [
     {   
         id:"ceo",
