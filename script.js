@@ -11,6 +11,7 @@ const persoonat = [
 
 console.log (persoonat);
 console.log (persoonat[0].name);
+
 const ceoCard = document.getElementById("ceo");
 ceoCard.addEventListener("click", function() {
     console.log("CEO card clicked!");
