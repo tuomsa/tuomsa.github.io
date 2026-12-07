@@ -1,5 +1,9 @@
 console.log ("Script loaded sssertsr");
 
+const WORKER_URL = "http://localhost:3000"; /* URL Workerille */
+const viestit = document.getElementById("messages"); /* Hakee HTML elementin id:llä "messages" */
+
+
 const persoonat = [   /*Persoonat arrray */
     {   
         id:"ceo", /* Persoonan id */
