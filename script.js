@@ -12,7 +12,7 @@ const persoonat = [
 console.log (persoonat);
 console.log (persoonat[0].name);
 
-const ceoCard = document.getElementById("ceo");
+const ceoCard = document.getElementById("ceoCARD");
 ceoCard.addEventListener("click", function() {
     console.log("CEO card clicked!");
     // Here you can add code to open a chat window or perform any other action when the CEO card is clicked.
