@@ -1,19 +1,65 @@
 console.log ("Script loaded sssertsr");
+
 const persoonat = [
     {   
         id:"ceo",
         name: "CEO",
         description: "",
-        systemPrompt: "This CEO is very interested in the latest trends in technology and business. They are always looking for innovative solutions to improve the company's performance and stay ahead of the competition. The CEO is a strategic thinker who values data-driven decision-making and is open to new ideas and perspectives.",
+        systemPrompt: "This CEO is very strategic.",
+
+    },
+
+        {   
+        id:"cfo",
+        name: "CFO",
+        description: "",
+        systemPrompt: "This CFO is very detail-oriented.",
+
+    },
+        {   
+        id:"cto",
+        name: "CTO",
+        description: "",
+        systemPrompt: "This CTO is very technical.",
+
+    },
+        {   
+        id:"hr",
+        name: "HR Director",
+        description: "",
+        systemPrompt: "This HR Director is very people-oriented.",
+
+    },
+        {   
+        id:"devils-advocate",
+        name: "Devil's Advocate",
+        description: "",
+        systemPrompt: "This Devil's Advocate is very critical.",
 
     }
 ];
 
-console.log (persoonat);
-console.log (persoonat[0].name);
-
 const ceoCard = document.getElementById("ceo");
 ceoCard.addEventListener("click", function() {
     console.log("CEO card clicked!");
-    // Here you can add code to open a chat window or perform any other action when the CEO card is clicked.
+});
+
+const cfoCard = document.getElementById("cfo");
+cfoCard.addEventListener("click", function() {
+    console.log("CFO card clicked!");
+});
+
+const ctoCard = document.getElementById("cto");
+ctoCard.addEventListener("click", function() {
+    console.log("CTO card clicked!");
+});
+
+const hrCard = document.getElementById("hr");
+hrCard.addEventListener("click", function() {
+    console.log("HR card clicked!");
+});
+
+const devilsAdvocateCard = document.getElementById("devils-advocate");
+devilsAdvocateCard.addEventListener("click", function() {
+    console.log("Devil's Advocate card clicked!");
 });
