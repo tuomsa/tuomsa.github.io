@@ -47,6 +47,12 @@ const persoonat = [   /*Persoonat arrray */
 let valittuPersoona = null; /* Pitää kirjaa mikä persoona on valittu */
 const viestiKentta = document.getElementById("message-box"); /* Hakee HTML elementin id:llä "message-box" */
 const lahetaNappi = document.getElementById("send-btn"); /* Hakee HTML elementin id:llä "send-btn" */
+function lisaaViesti(teksti) {
+    const p = document.createElement("p"); /* Luo uuden p elementin */
+    p.textContent = teksti; /* Asettaa p elementin tekstin */
+    viestit.append(p); /* Lisää p elementin viestit elementtiin */
+}
+
 
 const ceoCard = document.getElementById("ceo"); /* Hakee HTML elementin id:llä "ceo" */ 
 ceoCard.addEventListener("click", function() {
