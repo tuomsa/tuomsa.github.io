@@ -1,7 +1,7 @@
 console.log ("Script loaded sssertsr");
 
-const WORKER_URL = "http://localhost:3000"; /* URL Workerille */
-const viestit = document.getElementById("messages"); /* Hakee HTML elementin id:llä "messages" */
+const WORKER_URL = "http://frosty-cherry-5715.tuomashiljanen.workers.dev"; /*CloudFlare Worker*/
+const viestit = document.getElementById("messages"); /* Hakee HTML elementin id:llä "messages"*/
 
 
 const persoonat = [   /*Persoonat arrray */
