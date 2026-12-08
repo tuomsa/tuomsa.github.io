@@ -54,9 +54,10 @@ function lisaaViesti(teksti) {
 }
 
 
-const ceoCard = document.getElementById("ceo"); /* Hakee HTML elementin id:llä "ceo" */ 
+const ceoCard = document.getElementById("ceo"); /* CEO toiminnallisuuss */ 
 ceoCard.addEventListener("click", function() {
-    console.log("CEO card clicked!");
+  valittu = persoonat.find((p) => p.id === "ceo");
+  lisaaViesti("Valittu: " + valittu.name);
 });
 
 const cfoCard = document.getElementById("cfo"); 
