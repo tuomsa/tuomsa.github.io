@@ -1,7 +1,7 @@
 console.log ("Script loaded sssertsr");
 
 const WORKER_URL = "https://frosty-cherry-5715.tuomashiljanen.workers.dev"; /*CloudFlare Worker*/
-const viestit = document.getElementById("messages"); /* Hakee HTML elementin id:llä "messages"*/
+const viestit = document.getElementById("message-box"); /* Hakee HTML elementin id:llä "message-box"*/
 
 
 const persoonat = [   /*Persoonat arrray */
