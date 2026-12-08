@@ -83,6 +83,10 @@ devilsAdvocateCard.addEventListener("click", function() {
 
 
 lahetaNappi.addEventListener("click", async function() {
+        if (valittuPersoona === null) {
+        lisaaViesti("Valitse ensin henkilö kortista!");
+        return;
+    }
     const res = await fetch(WORKER_URL, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
