@@ -79,3 +79,17 @@ const devilsAdvocateCard = document.getElementById("devils-advocate"); /* Hakee 
 devilsAdvocateCard.addEventListener("click", function() {
     console.log("Devil's Advocate card clicked!");
 });
+
+
+lahetaNappi.addEventListener("click", async function() {
+    const res = await fetch(WORKER_URL, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+            messages: [{ role: "user", content: viestiKentta.value }],
+        }),
+    });
+
+    const data = await res.json();
+    console.log(data);
+});
