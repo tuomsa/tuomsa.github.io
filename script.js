@@ -62,7 +62,8 @@ ceoCard.addEventListener("click", function() {
 
 const cfoCard = document.getElementById("cfo"); 
 cfoCard.addEventListener("click", function() {
-    console.log("CFO card clicked!");
+    valittu = persoonat.find((p) => p.id === "cfo");
+    lisaaViesti("Valittu: " + valittu.name);
 });
 
 const ctoCard = document.getElementById("cto");       
@@ -86,7 +87,10 @@ lahetaNappi.addEventListener("click", async function() {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-            messages: [{ role: "user", content: viestiKentta.value }],
+            messages: [
+                { role: "user", content: viestiKentta.value },
+                { role: "system", content: valittuPersoona.systemPrompt}
+            ]
         }),
     });
 
