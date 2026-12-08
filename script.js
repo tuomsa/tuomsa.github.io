@@ -45,7 +45,8 @@ const persoonat = [   /*Persoonat arrray */
 
 
 let valittuPersoona = null; /* Pitää kirjaa mikä persoona on valittu */
-const viestiKentta = document.getElementById("message-box"); /* Hakee HTML elementin id:llä "message-box"*/
+const viestiKentta = document.getElementById("message-box"); /* Hakee HTML elementin id:llä "message-box" */
+const lahetaNappi = document.getElementById("send-btn"); /* Hakee HTML elementin id:llä "send-btn" */
 
 const ceoCard = document.getElementById("ceo"); /* Hakee HTML elementin id:llä "ceo" */ 
 ceoCard.addEventListener("click", function() {
