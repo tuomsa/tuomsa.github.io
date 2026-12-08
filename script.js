@@ -56,14 +56,14 @@ function lisaaViesti(teksti) {
 
 const ceoCard = document.getElementById("ceo"); /* CEO toiminnallisuuss */ 
 ceoCard.addEventListener("click", function() {
-  valittu = persoonat.find((p) => p.id === "ceo");
-  lisaaViesti("Valittu: " + valittu.name);
+  valittuPersoona = persoonat.find((p) => p.id === "ceo");
+  lisaaViesti("Valittu: " + valittuPersoona.name);
 });
 
 const cfoCard = document.getElementById("cfo"); 
 cfoCard.addEventListener("click", function() {
-    valittu = persoonat.find((p) => p.id === "cfo");
-    lisaaViesti("Valittu: " + valittu.name);
+    valittuPersoona = persoonat.find((p) => p.id === "cfo");
+    lisaaViesti("Valittu: " + valittuPersoona.name);
 });
 
 const ctoCard = document.getElementById("cto");       
@@ -92,8 +92,8 @@ lahetaNappi.addEventListener("click", async function() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
             messages: [
-                { role: "user", content: viestiKentta.value },
-                { role: "system", content: valittuPersoona.systemPrompt}
+                { role: "system", content: valittuPersoona.systemPrompt},
+                { role: "user", content: viestiKentta.value }
             ]
         }),
     });
